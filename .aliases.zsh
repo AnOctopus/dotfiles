@@ -31,7 +31,6 @@ dclean () {
     docker rm $(docker ps -a -q)
 }
 
-alias psh="poetry shell"
-alias pyt="PYTHONPATH=lib pytest -l --disable-warnings lib/tests/"
-
-alias steamapps="cd ~/.local/share/Steam/steamapps/common/"
+alias activate="source .venv/bin/activate"
+alias cvenv='deactivate; rm -r .venv; pyenv exec python -m venv .venv; activate'
+alias debug='python -m debugpy --listen 5678 --wait-for-client --log-to log/ .venv/bin/streamlit run'
