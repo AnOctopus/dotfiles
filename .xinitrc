@@ -1,7 +1,5 @@
 #!/bin/zsh
 
-# xrandr --setprovideroutputsource modesetting NVIDIA-0
-xrandr --setprovideroutputsource nvidia intel
 xrandr --auto
 
 # start some nice programs
@@ -37,7 +35,7 @@ export QT_IM_MODULE=ibus
 xset -b
 
 ibus-daemon -drx
-redshift -b 1:.7 &
+redshift -b 1:.7 -l 37.87:-122.27 &
 
 # tap capslock to press escape
 killall xcape

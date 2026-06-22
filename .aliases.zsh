@@ -15,7 +15,6 @@ alias t="time"
 alias ssh="TERM=xterm-256color ssh"
 
 alias which="which -a"
-alias pgrep="pgrep -ia"
 alias envs="env | sort"
 alias dus="du -d 1 -h -a 2>/dev/null | sort -h"
 # alias upgrade="s nix-channel --update && s nix-env -u && pikaur -Syu"
@@ -25,12 +24,8 @@ alias e="emacsclient"
 alias E="SUDO_EDITOR=\"emacsclient -a emacs\" sudoedit"
 alias s="sudo"
 
-alias k="kubectl"
-alias kctx="kubectx"
-alias kns="kubens"
 alias d="docker"
 alias dc="docker-compose"
-alias denv='eval "$(minikube docker-env)" && export PS1="(denv) $PS1"'
 dclean () {
     docker rmi $(docker images -q -f dangling=true)
     docker rm $(docker ps -a -q)
@@ -38,3 +33,5 @@ dclean () {
 
 alias psh="poetry shell"
 alias pyt="PYTHONPATH=lib pytest -l --disable-warnings lib/tests/"
+
+alias steamapps="cd ~/.local/share/Steam/steamapps/common/"

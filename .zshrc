@@ -14,16 +14,19 @@ bashcompinit
 
 zstyle ':completion:*' rehash true
 
-source $HOME/antigen/antigen.zsh
+# xset s off
+# xset -dpms
+
+source /usr/share/zsh/share/antigen.zsh
 
 antigen bundle zsh-users/zsh-history-substring-search
 antigen bundle zsh-users/zsh-completions src
 
 antigen bundle git
-antigen bundle docker
 
 zmodload zsh/terminfo
 bindkey "$terminfo[kcuu1]" history-substring-search-up
+bindkey "^[[5~" history-substring-search-up
 bindkey "$terminfo[kcud1]" history-substring-search-down
 
 
