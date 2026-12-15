@@ -6,8 +6,9 @@ export PATH="$PATH:$HOME/.ghcup/bin:$HOME/.emacs.d/bin:$HOME/bin"
 
 eval "$(fasd --init auto)"
 
-export EDITOR="emacsclient"
-export ALTERNATE_EDITOR="emacs"
+#export EDITOR="emacs"
+export EDITOR="emacsclient -c"
+export ALTERNATE_EDITOR="vim"
 
 export XDG_CONFIG_HOME="$HOME/.config"
 

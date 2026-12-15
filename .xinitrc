@@ -46,6 +46,8 @@ redshift -b 1:.7 -l 37.87:-122.27 &
 killall xcape
 xcape -t 200 -e 'Control_L=Escape'
 
+emacs --daemon &
+
 # window manager
 export XDG_CURRENT_DESKTOP=i3
 export XDG_SESSION_TYPE=x11

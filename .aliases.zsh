@@ -20,7 +20,7 @@ alias dus="du -d 1 -h -a 2>/dev/null | sort -h"
 # alias upgrade="s nix-channel --update && s nix-env -u && pikaur -Syu"
 alias update="pikaur -Syu"
 
-alias e="emacsclient"
+alias e="emacsclient -c -n"
 alias E="SUDO_EDITOR=\"emacsclient -a emacs\" sudoedit"
 alias s="sudo"
 
