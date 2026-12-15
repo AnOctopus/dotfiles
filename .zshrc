@@ -14,8 +14,6 @@ bashcompinit
 
 zstyle ':completion:*' rehash true
 
-# xset s off
-# xset -dpms
 
 source /usr/share/zsh/share/antigen.zsh
 
