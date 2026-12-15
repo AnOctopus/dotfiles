@@ -1,2 +1,23 @@
 /.lein/repl-history
 /openseeface/
+
+# ~/.config is a symlink to .config here, so it fills up with app data and
+# logins. Ignore everything in it except the configs listed below.
+/.config/*
+
+!/.config/dmenu-frecency/
+/.config/dmenu-frecency/*
+!/.config/dmenu-frecency/config.json
+
+!/.config/fcitx5/
+/.config/fcitx5/*
+!/.config/fcitx5/config
+!/.config/fcitx5/profile
+
+!/.config/htop/
+/.config/htop/*
+!/.config/htop/htoprc
+
+!/.config/mimeapps.list
+!/.config/systemd/
+!/.config/yapf/
