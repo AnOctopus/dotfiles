@@ -38,8 +38,7 @@ Clone this repo to `~/dotfiles`. Then, for each tracked top-level item except
 the ones below, create a relative link in `~`, such as
 `~/.zshrc -> dotfiles/.zshrc`.
 
-Don't link `.git`, `.gitignore`, `.claude`, `SETUP.md` or `htoprc` (an old
-copy; htop reads `.config/htop/htoprc`).
+Don't link `.git`, `.gitignore`, `.claude` or `SETUP.md`.
 
 - Already the right link: leave it alone.
 - Anything else in the way: move it to `~/dotfiles-backup-<date>/`, then link.
