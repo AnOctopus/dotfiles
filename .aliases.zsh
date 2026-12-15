@@ -19,6 +19,7 @@ alias envs="env | sort"
 alias dus="du -d 1 -h -a 2>/dev/null | sort -h"
 # alias upgrade="s nix-channel --update && s nix-env -u && pikaur -Syu"
 alias update="pikaur -Syu"
+alias psg="ps aux | grep"
 
 alias e="emacsclient -c -n"
 alias E="SUDO_EDITOR=\"emacsclient -a emacs\" sudoedit"
@@ -33,4 +34,3 @@ dclean () {
 
 alias activate="source .venv/bin/activate"
 alias cvenv='deactivate; rm -r .venv; pyenv exec python -m venv .venv; activate'
-alias debug='python -m debugpy --listen 5678 --wait-for-client --log-to log/ .venv/bin/streamlit run'
