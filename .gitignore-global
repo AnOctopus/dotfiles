@@ -19,3 +19,5 @@ target/
 *.key
 *.tgz
 __snapshots__/
+
+**/.claude/settings.local.json
