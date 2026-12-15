@@ -26,15 +26,14 @@ if [ -f "$usermodmap" ]; then
 fi
 
 
-# anthy
-export GTK_IM_MODULE=ibus
-export XMODIFIERS=@im=ibus
-export QT_IM_MODULE=ibus
+export GTK_IM_MODULE=fcitx
+export QT_IM_MODULE=fcitx
+export XMODIFIERS=@im=fcitx
+fcitx5 -d
 
 # remove the beep
 xset -b
 
-ibus-daemon -drx
 redshift -b 1:.7 -l 37.87:-122.27 &
 
 # tap capslock to press escape
