@@ -106,8 +106,6 @@ bindsym $mod+Shift+r restart
 # exit i3 (logs you out of your X session)
 bindsym $mod+Shift+E exec "i3-nagbar -t warning -m 'You pressed the exit shortcut. Do you really want to exit i3? This will end your X session.' -b 'Yes, exit i3' 'i3-msg exit'"
 
-bindsym $mod+bracketright exec ~/bin/xrandr-reset
-
 bindsym Print exec deepin-screen-recorder
 
 bindsym XF86MonBrightnessUp exec brightnessctl set 10%+
@@ -115,6 +113,9 @@ bindsym XF86MonBrightnessDown exec brightnessctl set 10%-
 
 # Add 1 to the on-stream death counter (needs chat-counter/run.sh running)
 bindsym F24 exec --no-startup-id curl -s -m 2 http://localhost:8766/c/deaths/inc
+
+# Add and remove screens as monitors are plugged in and out
+exec --no-startup-id ~/bin/screen-autoconf
 
 # Bridge StatusNotifierItem (D-Bus) tray icons into i3bar's XEmbed tray
 exec --no-startup-id snixembed --fork

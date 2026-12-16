@@ -98,7 +98,8 @@ gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 
 - `.xinitrc` sets the display `eDP-1` to 1920x1200. Check the name and mode
   with `xrandr`.
-- `~/bin/xrandr-reset` (`$mod+]`) expects `eDP-1` and `HDMI-1-0`.
+- `~/bin/screen-autoconf` arranges the monitors as they are plugged in. The
+  laptop screen's name and the expected resolutions are at the top of it.
 
 ## 7. Check
 
