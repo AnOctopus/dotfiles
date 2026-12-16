@@ -19,7 +19,7 @@ sudo pacman -S --needed base-devel git zsh vim emacs htop fasd curl psmisc \
   xorg-server xorg-xinit xorg-xrandr xorg-setxkbmap xorg-xset xorg-xrdb \
   i3-wm i3status dmenu snixembed rxvt-unicode adobe-source-code-pro-fonts \
   fcitx5 fcitx5-mozc fcitx5-gtk fcitx5-qt fcitx5-configtool \
-  xcape redshift brightnessctl deepin-screen-recorder \
+  xcape redshift brightnessctl maim xclip \
   pipewire pipewire-pulse wireplumber xdg-desktop-portal-gtk \
   firefox-developer-edition meson ninja
 ```
