@@ -94,6 +94,15 @@ that shows up on the black bar:
 gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 ```
 
+Caps Lock as Ctrl. `setxkbmap` in `.xinitrc` only reaches keyboards that are
+already connected. X sets a keyboard up again when it is replugged, and
+whenever a package update reloads udev, so the option has to be in the X
+config too. It takes effect at the next `startx`:
+
+```
+sudo localectl --no-convert set-x11-keymap us pc105 colemak ctrl:nocaps
+```
+
 ## 6. Adjust for the hardware
 
 - `.xinitrc` sets the display `eDP-1` to 1920x1200. Check the name and mode
