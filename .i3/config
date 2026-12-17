@@ -121,6 +121,9 @@ exec --no-startup-id ~/bin/screen-autoconf
 # Bridge StatusNotifierItem (D-Bus) tray icons into i3bar's XEmbed tray
 exec --no-startup-id snixembed --fork
 
+# Wi-Fi icon in the tray, for switching networks
+exec --no-startup-id nm-applet
+
 # Start i3bar to display a workspace bar (plus the system information i3status
 # finds out, if available)
 bar {
