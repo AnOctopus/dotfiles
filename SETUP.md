@@ -18,8 +18,9 @@ From the official repos:
 sudo pacman -S --needed base-devel git zsh vim emacs htop fasd curl psmisc \
   xorg-server xorg-xinit xorg-xrandr xorg-setxkbmap xorg-xset xorg-xrdb \
   i3-wm i3status dmenu snixembed rxvt-unicode adobe-source-code-pro-fonts \
+  ttf-nerd-fonts-symbols \
   fcitx5 fcitx5-mozc fcitx5-gtk fcitx5-qt fcitx5-configtool \
-  xcape redshift brightnessctl maim xclip network-manager-applet \
+  xcape redshift brightnessctl maim xclip network-manager-applet ripgrep fd \
   pipewire pipewire-pulse wireplumber xdg-desktop-portal-gtk \
   firefox-developer-edition meson ninja
 ```
@@ -60,8 +61,9 @@ Never force-add ignored files.
 | `git@github.com:AnOctopus/.doom.d.git` | `~/.doom.d` |
 | `https://github.com/doomemacs/core` | `~/.config/emacs` |
 
-Then run `~/.config/emacs/bin/doom install`. `.zshenv` still has the old
-`~/.emacs.d/bin` on `PATH`, so use the full path for `doom`.
+Clone Doom with `--recurse-submodules`: its modules are in a submodule. Then
+run `doom install` (`.zshenv` puts `~/.config/emacs/bin` on `PATH`). After
+`git pull` in `~/.config/emacs` or an Emacs upgrade, run `doom sync -u`.
 
 ## 4. Custom i3
 
